@@ -16,3 +16,25 @@ document.addEventListener("DOMContentLoaded", () => {
     try { localStorage.setItem("theme", light ? "light" : "dark"); } catch {}
   };
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+  const links = Array.from(document.querySelectorAll('nav a[href^="#"]'));
+  if (!links.length) return;
+  const sections = links.map(link => document.querySelector(link.hash));
+  const header = document.querySelector("header");
+  let current;
+  function highlightSection() {
+    const threshold = header.offsetHeight + 55;
+    const atEnd = window.scrollY + window.innerHeight >= root.scrollHeight - 2;
+    const index = atEnd ? links.length - 1 :
+      sections.findLastIndex(section => section.getBoundingClientRect().top <= threshold);
+    const active = links[Math.max(0, index)];
+    if (current === active) return;
+    links.forEach(link => link.removeAttribute("aria-current"));
+    active.setAttribute("aria-current", "location");
+    current = active;
+  }
+  highlightSection();
+  window.addEventListener("scroll", highlightSection, { passive: true });
+  window.addEventListener("resize", highlightSection);
+});

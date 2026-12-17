@@ -63,3 +63,13 @@ footer a:first-child {margin-right:auto}
   background:var(--accent);color:var(--bg);font:600 16px "Segoe UI",sans-serif;
 }
 .contact button:hover {opacity:.85}
+
+header {position:sticky;top:0;background:var(--bg);z-index:2}
+html {scroll-padding-top:104px}
+.chapter {margin-top:84px}
+.chapter > h2 {font:bold clamp(36px,4vw,54px)/1.1 Arial;letter-spacing:-.045em}
+.row h3 {margin:0 0 8px;font-size:21px;line-height:1.35}
+@media(max-width:850px){
+  html {scroll-padding-top:145px}
+  .chapter {margin-top:60px}
+}
