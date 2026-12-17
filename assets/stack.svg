@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420">
+<defs>
+ <radialGradient id="halo"><stop stop-color="#167b99" stop-opacity=".5"/><stop offset="1" stop-color="#167b99" stop-opacity="0"/></radialGradient>
+ <linearGradient id="face" x2="1" y2="1"><stop stop-color="#346e9b"/><stop offset=".55" stop-color="#12354f"/><stop offset="1" stop-color="#126c72"/></linearGradient>
+ <pattern id="grid" width="48" height="24" patternUnits="userSpaceOnUse"><path d="M0 12 24 0 48 12 24 24Z" stroke="#659eba" stroke-opacity=".24" fill="none"/></pattern>
+ <g id="layer" stroke-linejoin="round">
+ <path d="M96 120v22l144 72 144-72v-22" fill="#102137" stroke="#438bab"/>
+ <path d="M240 192v22l144-72v-22" fill="#164352" stroke="#438bab"/>
+ <path d="M96 120 240 48 384 120 240 192Z" fill="url(#face)" stroke="#72e7e2"/>
+ <path d="M96 120 240 48 384 120 240 192Z" fill="url(#grid)"/>
+ <path stroke="#7bffdb" stroke-width="5" stroke-linecap="round" d="M114 140h0m11 5h0m11 6h0"/>
+ </g>
+</defs>
+<ellipse cx="240" cy="210" rx="240" ry="210" fill="url(#halo)"/>
+<path d="M0 216 240 96 480 216 240 336Z" fill="url(#grid)"/>
+<path stroke="#40b6bc" fill="none" stroke-dasharray="4 5" d="M240 12v396M48 96v204l192 96 192-96V96L240 0Z"/>
+<use href="#layer" y="156"/><use href="#layer" y="90"/><use href="#layer" y="24"/>
+<g fill="#73f5d6" stroke="#a9fff0"><path d="M192 144v-34l48-24 48 24v34l-48 24Z" fill="#138781"/><path d="M240 168v-34l48-24v34Z" fill="#11516a"/><path d="M192 110l48-24 48 24-48 24Z"/>
+<circle cx="48" cy="300" r="4"/><circle cx="432" cy="96" r="4"/><circle cx="240" cy="396" r="4"/></g>
+</svg>

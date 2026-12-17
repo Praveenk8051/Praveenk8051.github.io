@@ -1,0 +1,47 @@
+:root {color-scheme:dark;--bg:#090f19;--text:#f1f5ff;--muted:#abbad0;--line:#263446;--accent:#60e4ce}
+:root.light {color-scheme:light;--bg:#f7fafc;--text:#102137;--muted:#42566e;--line:#c9d6df;--accent:#006b60}
+body {margin:auto;width:min(88%,1120px);background:var(--bg);color:var(--text);font:17px/1.6 "Segoe UI",sans-serif}
+header,nav,footer,.actions {display:flex;align-items:center;gap:32px}
+header {padding:22px 0;border-bottom:1px solid var(--line)}
+.brand {margin-right:auto;font:bold 26px Arial;letter-spacing:-1px;color:var(--text)}
+a {color:var(--muted);text-decoration:none;font-size:15px;font-weight:500}
+span,small,a:hover,[aria-current],strong,.more {color:var(--accent)}
+button,.actions a {border:1px solid var(--line);border-radius:8px;color:var(--text);background:transparent}
+button {font:26px Arial;width:40px;height:40px;cursor:pointer;border-radius:50%}
+button:hover,.actions a:hover {border-color:var(--accent)}
+main {padding:64px 0}
+.hero,.impact,.row {display:grid;align-items:center}
+.hero {grid-template-columns:56% 44%;margin-bottom:60px}
+img {width:100%}
+small {font:600 13px/1.7 Consolas,monospace;letter-spacing:1.5px;text-transform:uppercase}
+h1 {font:bold clamp(44px,5.5vw,78px)/1.04 Arial;letter-spacing:-.055em;margin:18px 0 24px}
+p,article {color:var(--muted);max-width:545px;margin:0}
+.actions {gap:14px;margin-top:32px}
+.actions a {padding:12px 20px;font-weight:600}
+.actions .primary {background:var(--accent);color:var(--bg)}
+.primary:hover {opacity:.85}
+.impact,.row,footer {border-top:1px solid var(--line);padding-top:32px}
+.impact {grid-template-columns:repeat(3,1fr);align-items:start;gap:6%}
+article {font-size:16px}
+strong {display:block;font:bold 42px Arial;letter-spacing:-2px;margin-bottom:8px}
+.row {grid-template-columns:32% 1fr;align-items:start;margin-top:32px}
+h2 {margin:0 0 8px;font-size:21px;line-height:1.35}
+.row p {max-width:680px}
+.item {display:block;padding:5px 0;font-size:17px}
+.more {display:inline-block;margin-top:40px}
+footer {padding-bottom:36px;flex-wrap:wrap}
+footer a:first-child {margin-right:auto}
+@media(max-width:850px){
+  header {flex-wrap:wrap;gap:15px}
+  nav {order:3;width:100%;justify-content:space-between;gap:4px}
+  nav a {font-size:clamp(12px,3.4vw,15px)}
+  main {padding:38px 0}
+  .hero,.impact,.row {grid-template-columns:1fr;gap:14px}
+  .hero {margin-bottom:12px}
+  img {max-width:330px;justify-self:center}
+  .impact {gap:30px}
+  .actions a {font-size:14px;padding:11px 12px}
+  .actions,footer {gap:12px;flex-wrap:wrap}
+  footer a:first-child {width:100%}
+  h1 {font-size:clamp(36px,11vw,64px)}
+}
